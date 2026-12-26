@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-zai",
-  "version": "1.3.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.3.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.4.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/zai request identity to 3.0.69.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/zai request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-zai",
   "upstream": [
     {
       "name": "@ai-sdk/zai",
-      "reviewedVersion": "3.0.69",
+      "reviewedVersion": "3.0.76",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.zai`, `ZAIProvider`, `ZAILanguageModel`, `ZAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-zai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.69 to 3.0.76.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-A/x47RuZzI2hnbn+P3BqHZH0SPrs8lbXiHHBJB/c9YG+osBl5r8JVuj6rg8qXbP+a+h6DsIl0YNIo2XF43Xw1A==",
-      "sourceRef": "npm:@ai-sdk/zai@3.0.69",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-lx9P+2Qef58nyTUwZjs+Y17ON7XYyLZ8DIPXms3Fd2uv6+TNhewJmlnPGWo4JehH3dIB/dydUds1fxO+eD5BlA==",
+      "sourceRef": "npm:@ai-sdk/zai@3.0.76",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/zai request identity to 3.0.69."
+      "contractReview": "Refresh the provider identity. The TypeScript provider types narrow options at compile time."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -77,7 +77,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-zai/Sources/SwiftAIZAI/ZAIProvider.swift",
-      "sha256": "5b7a92fa44d128cbe38ff533dfc14ca467f8c9cdf210573235d8293ca680240c"
+      "sha256": "c84005be8bedfa1d50211f1879bf8b7bc388261cb334e5b1bceddd42f03f28ac"
     },
     {
       "canonicalPath": "Packages/swift-ai-zai/Sources/SwiftAIZAI/ZAIProviderSettings.swift",
@@ -101,7 +101,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-zai/Tests/SwiftAIZAITests/ZAIProviderTests.swift",
-      "sha256": "6ed478e9a5d2aa7383f369c431184a5ddffff28e18fe999e9068b593faa30ea7"
+      "sha256": "3f0840af0e6dbc197e4f46f62d3dcd2904fd847552328567e6b2ee1bc83ff4e3"
     },
     {
       "canonicalPath": "Packages/swift-ai-zai/Tests/SwiftAIZAITests/ZAIWarningOrderTests.swift",

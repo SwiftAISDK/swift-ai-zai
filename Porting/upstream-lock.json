@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/zai",
-      "reviewedVersion": "3.0.69",
+      "reviewedVersion": "3.0.76",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.zai`, `ZAIProvider`, `ZAILanguageModel`, `ZAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-zai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.69 to 3.0.76.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-A/x47RuZzI2hnbn+P3BqHZH0SPrs8lbXiHHBJB/c9YG+osBl5r8JVuj6rg8qXbP+a+h6DsIl0YNIo2XF43Xw1A==",
-      "sourceRef": "npm:@ai-sdk/zai@3.0.69",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-lx9P+2Qef58nyTUwZjs+Y17ON7XYyLZ8DIPXms3Fd2uv6+TNhewJmlnPGWo4JehH3dIB/dydUds1fxO+eD5BlA==",
+      "sourceRef": "npm:@ai-sdk/zai@3.0.76",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/zai request identity to 3.0.69."
+      "contractReview": "Refresh the provider identity. The TypeScript provider types narrow options at compile time."
     }
   ]
 }
